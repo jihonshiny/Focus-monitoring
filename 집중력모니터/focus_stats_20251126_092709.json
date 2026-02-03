@@ -1,0 +1,49 @@
+{
+  "session_id": "20251126_092709",
+  "start_time": "2025-11-26 09:27:09",
+  "end_time": "2025-11-26 10:08:11",
+  "total_duration_minutes": 41.0,
+  "frames_processed": 5185,
+  "focus_rate": 76.8,
+  "final_score": 0,
+  "posture_score": 0,
+  "interruptions": 34,
+  "focus_sessions": [
+    {
+      "start": "09:27:20",
+      "duration": 11
+    },
+    {
+      "start": "09:27:41",
+      "duration": 24
+    },
+    {
+      "start": "09:28:18",
+      "duration": 18
+    },
+    {
+      "start": "09:28:37",
+      "duration": 26
+    },
+    {
+      "start": "09:29:23",
+      "duration": 46
+    },
+    {
+      "start": "09:30:48",
+      "duration": 11
+    },
+    {
+      "start": "09:59:13",
+      "duration": 19
+    },
+    {
+      "start": "09:59:44",
+      "duration": 10
+    },
+    {
+      "start": "10:00:42",
+      "duration": 449
+    }
+  ]
+}

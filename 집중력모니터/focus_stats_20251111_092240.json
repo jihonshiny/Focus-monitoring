@@ -1,0 +1,21 @@
+{
+  "session_id": "20251111_092240",
+  "start_time": "2025-11-11 09:22:40",
+  "end_time": "2025-11-11 09:25:57",
+  "total_duration_minutes": 3.3,
+  "focus_rate": 93.3,
+  "final_score": 42.7,
+  "interruptions": 2,
+  "focus_sessions": [
+    {
+      "start": "09:22:40",
+      "duration": 121
+    },
+    {
+      "start": "09:24:53",
+      "duration": 64
+    }
+  ],
+  "longest_session": 121,
+  "average_session": 92.5
+}

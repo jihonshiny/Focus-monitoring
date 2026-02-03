@@ -1,0 +1,31 @@
+{
+  "session_id": "20251112_003840",
+  "start_time": "2025-11-12 00:38:40",
+  "end_time": "2025-11-12 00:41:38",
+  "total_duration_minutes": 3.0,
+  "frames_processed": 1286,
+  "focus_rate": 90.8,
+  "away_rate": 9.2,
+  "final_score": 38.2,
+  "interruptions": 6,
+  "focus_sessions": [
+    {
+      "start": "00:38:52",
+      "duration": 16
+    },
+    {
+      "start": "00:39:25",
+      "duration": 17
+    },
+    {
+      "start": "00:39:43",
+      "duration": 56
+    },
+    {
+      "start": "00:40:43",
+      "duration": 55
+    }
+  ],
+  "longest_session": 56,
+  "average_session": 36.0
+}
